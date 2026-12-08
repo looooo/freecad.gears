@@ -1,14 +1,14 @@
 coin_version: SIM Coin 4.0.10
-freecad_version: 1.1.3
+freecad_version: 26.3.0
 freecad_version_full:
-- '1'
-- '1'
+- '26'
 - '3'
-- 20260725 (Git shallow)
+- '0'
+- 20260916 (Git shallow)
 - Unknown
-- 2026/07/25 04:52:02
-- grafted,grafted
-- 145529fe741292ff0b3977a01195bf0247425794
-occt_version: 7.9.3
+- 2026/09/16 06:32:59
+- (HEAD detached at a4ce44d33)
+- a4ce44d33b7e42e16cb8156058a1894237042ab4
+occt_version: 8.0.1
 pivy_version: 0.6.11
-python_version: 3.12.13
+python_version: 3.14.10
